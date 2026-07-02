@@ -183,7 +183,7 @@ function CreateBoonLootButtons( lootData, reroll)
 					tooltipData.Level = existingNum
 				end
 			elseif lootData.StackOnly then
-				tooltipData = GetProcessedTraitData({ Unit = CurrentRun.Hero, TraitName = itemData.ItemName, FakeStackNum = lootData.StackNum, RarityMultiplier = upgradeData.RarityMultiplier})
+				tooltipData = GetProcessedTraitData({ Unit = CurrentRun.Hero, TraitName = itemData.ItemName, FakeStackNum = lootData.StackNum })
 				tooltipData.OldLevel = traitNum;
 				tooltipData.NewLevel = traitNum + lootData.StackNum;
 				tooltipData.Title = GetTraitTooltipTitle( TraitData[itemData.ItemName] )
