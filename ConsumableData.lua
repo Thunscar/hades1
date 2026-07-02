@@ -160,7 +160,7 @@ ConsumableData =
 		Cost = 200,
 		AddResources =
 		{
-			GiftPoints = 1,
+			GiftPoints = 2,
 		},
 		UseText = "UseTakeItem",
 		UsePromptOffsetY = 30,
@@ -288,7 +288,7 @@ ConsumableData =
 		Icon = "SuperGiftIconSmall",
 		AddResources =
 		{
-			SuperGiftPoints = 1,
+			SuperGiftPoints = 2,
 		},
 		OnUsedFunctionName = "BountyEarnedPresentation",
 		UsePromptOffsetY = 30,
@@ -354,7 +354,7 @@ ConsumableData =
 		Cost = 50,
 		AddResources =
 		{
-			LockKeys = 1,
+			LockKeys = 3,
 		},
 		UseText = "UseLockKeyDrop",
 		PurchaseText = "Shop_UseLockKeyDrop",
@@ -785,7 +785,7 @@ ConsumableData =
 		},
 		AddResources =
 		{
-			MetaPoints = 10,
+			MetaPoints = 30,
 		},
 		SpawnSound = "/SFX/Player Sounds/DarknessRewardDrop",
 		ConsumeSound = "/SFX/Player Sounds/DarknessCollectionPickup",
@@ -1229,7 +1229,7 @@ ConsumableData =
 		},
 		AddResources =
 		{
-			Gems = 5,
+			Gems = 15,
 		},
 		SpawnSound = "/SFX/GemDropSFX",
 		ConsumeSound = "/SFX/GemPickup",
@@ -1379,7 +1379,7 @@ ConsumableData =
 		},
 		AddResources =
 		{
-			SuperGems = 1,
+			SuperGems = 2,
 		},
 		SpawnSound = "/SFX/SuperGemDropSFX",
 		ConsumeSound = "/SFX/SuperGemPickup",
@@ -1444,7 +1444,7 @@ ConsumableData =
 		},
 		AddResources =
 		{
-			SuperLockKeys = 1,
+			SuperLockKeys = 2,
 		},
 		SpawnSound = "/SFX/TitanBloodDropSFX",
 		ConsumeSound = "/SFX/TitanBloodPickupSFX",
