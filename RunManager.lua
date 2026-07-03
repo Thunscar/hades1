@@ -301,7 +301,23 @@ function StartNewRun( prevRun, args )
 	else
 		CurrentRun.CurrentRoom = ChooseStartingRoom( CurrentRun, "Tartarus" )
 	end
-	CurrentRun.CurrentRoom.ChosenRewardType = "WeaponUpgrade"
+
+
+	local currentRoom = CurrentRun.CurrentRoom
+	local hasForcedReward = false
+
+	if currentRoom.ForcedRewards ~= nil then
+		for i, forcedReward in pairs( currentRoom.ForcedRewards ) do
+			if IsGameStateEligible( CurrentRun, forcedReward, forcedReward.GameStateRequirements ) then
+				hasForcedReward = true
+				break
+			end
+		end
+	end
+
+	if currentRoom.ChosenRewardType ~= nil and not hasForcedReward then
+		CurrentRun.CurrentRoom.ChosenRewardType = "WeaponUpgrade"
+	end
 	return CurrentRun
 
 end
