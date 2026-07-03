@@ -20907,6 +20907,22 @@ RewardStoreData =
 			},
 		},
 		{
+			Name = "Boon",
+			AllowDuplicates = true,
+			GameStateRequirements =
+			{
+				-- None
+			},
+		},
+		{
+			Name = "Boon",
+			AllowDuplicates = true,
+			GameStateRequirements =
+			{
+				-- None
+			},
+		},
+		{
 			Name = "StackUpgrade",
 			GameStateRequirements =
 			{

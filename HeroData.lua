@@ -67,7 +67,7 @@ HeroData =
 			--LockKeys = 10,
 		},
 
-		TargetMetaRewardsRatio = 0.3,
+		TargetMetaRewardsRatio = 0.2,
 		TargetMetaRewardsAdjustSpeed = 2.0,
 		ShrinePointMetaPointBonusMultiplier = 0.02,
 
